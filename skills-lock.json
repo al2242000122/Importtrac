@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "scroll-experience": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "3074cd7685512873bb403914d300f55d1827b3bce685a3b29af4853d9cbd8ea3"
+    }
+  }
+}
